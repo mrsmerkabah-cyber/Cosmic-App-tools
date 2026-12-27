@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Address",
+  "description": "Interactive 4D interstellar star chart mapping 7 nested cosmic scales with live Codex coordinates, Earth surface locator, and a built-in hypercube command language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
